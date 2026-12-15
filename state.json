@@ -3,8 +3,8 @@
   "username": "thsottiaux",
   "userId": "1953337039510003712",
   "initializedAt": "2026-10-17T15:51:01.628Z",
-  "sinceId": "2130209164953841732",
-  "lastSuccessAt": "2026-12-09T21:59:46.889Z",
+  "sinceId": "2132943121143239029",
+  "lastSuccessAt": "2026-12-15T22:55:48.106Z",
   "sent": {
     "2111492028177723532": "2026-10-17T17:59:18.423Z",
     "2111492673890824348": "2026-10-17T17:59:22.900Z",
@@ -59,6 +59,180 @@
     "2128395632465576043": "2026-12-03T11:46:35.418Z",
     "2130209164953841732": "2026-12-08T22:11:17.969Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "2131467464085262744",
+      "post": {
+        "id": "2131467464085262744",
+        "canonicalId": "2131467464085262744",
+        "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
+        "createdAt": "2026-12-11T19:13:38.000Z",
+        "url": "https://x.com/thsottiaux/status/2131467464085262744",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2131494304573215049",
+      "post": {
+        "id": "2131494304573215049",
+        "canonicalId": "2131494304573215049",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+        "createdAt": "2026-12-11T21:00:18.000Z",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "media": [
+          {
+            "mediaKey": "2131493575963914240",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
+            "altText": null
+          }
+        ],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2131634402371518654",
+      "post": {
+        "id": "2131634402371518654",
+        "canonicalId": "2131634402371518654",
+        "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+        "createdAt": "2026-12-12T06:17:00.000Z",
+        "url": "https://x.com/thsottiaux/status/2131634402371518654",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2131814510151516209",
+      "post": {
+        "id": "2131814510151516209",
+        "canonicalId": "2131814510151516209",
+        "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
+        "createdAt": "2026-12-12T18:12:41.000Z",
+        "url": "https://x.com/thsottiaux/status/2131814510151516209",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2131857045674680493",
+      "post": {
+        "id": "2131857045674680493",
+        "canonicalId": "2131857045674680493",
+        "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+        "createdAt": "2026-12-12T21:01:42.000Z",
+        "url": "https://x.com/thsottiaux/status/2131857045674680493",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2131982894872789205",
+      "post": {
+        "id": "2131982894872789205",
+        "canonicalId": "2131982894872789205",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "createdAt": "2026-12-13T05:21:47.000Z",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2132375249044042232",
+      "post": {
+        "id": "2132375249044042232",
+        "canonicalId": "2132375249044042232",
+        "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+        "createdAt": "2026-12-14T07:20:51.000Z",
+        "url": "https://x.com/thsottiaux/status/2132375249044042232",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2132541970656772548",
+      "post": {
+        "id": "2132541970656772548",
+        "canonicalId": "2132541970656772548",
+        "text": "The team wants another round of feedback on Daybreak. Do you use the plugin or the models? What could be better?",
+        "createdAt": "2026-12-14T18:23:21.000Z",
+        "url": "https://x.com/thsottiaux/status/2132541970656772548",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2132542840286879982",
+      "post": {
+        "id": "2132542840286879982",
+        "canonicalId": "2132542840286879982",
+        "text": "Livestream at 11am PST. Something fast.",
+        "createdAt": "2026-12-14T18:26:48.000Z",
+        "url": "https://x.com/thsottiaux/status/2132542840286879982",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2132557034906361913",
+      "post": {
+        "id": "2132557034906361913",
+        "canonicalId": "2132557034906361913",
+        "text": "Skydive",
+        "createdAt": "2026-12-14T19:23:12.000Z",
+        "url": "https://x.com/thsottiaux/status/2132557034906361913",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2132943121143239029",
+      "post": {
+        "id": "2132943121143239029",
+        "canonicalId": "2132943121143239029",
+        "text": "Skydive + GPT-6.3 Astra in persistent mode",
+        "createdAt": "2026-12-15T20:57:22.000Z",
+        "url": "https://x.com/thsottiaux/status/2132943121143239029",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    }
+  ],
   "testEmailSentAt": "2026-10-17T15:47:19.909Z"
 }

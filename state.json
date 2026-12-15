@@ -60,25 +60,10 @@
     "2130209164953841732": "2026-12-08T22:11:17.969Z",
     "2131467464085262744": "2026-12-15T22:55:53.885Z",
     "2131494304573215049": "2026-12-15T22:55:58.494Z",
-    "2131634402371518654": "2026-12-15T22:56:02.934Z"
+    "2131634402371518654": "2026-12-15T22:56:02.934Z",
+    "2131814510151516209": "2026-12-15T22:56:07.382Z"
   },
   "pending": [
-    {
-      "id": "2131814510151516209",
-      "post": {
-        "id": "2131814510151516209",
-        "canonicalId": "2131814510151516209",
-        "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
-        "createdAt": "2026-12-12T18:12:41.000Z",
-        "url": "https://x.com/thsottiaux/status/2131814510151516209",
-        "media": [],
-        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
-        "hasArticle": false
-      },
-      "attempts": 1,
-      "status": "sending",
-      "lastAttemptAt": "2026-12-15T22:56:04.319Z"
-    },
     {
       "id": "2131857045674680493",
       "post": {

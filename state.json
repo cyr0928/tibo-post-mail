@@ -59,25 +59,10 @@
     "2128395632465576043": "2026-12-03T11:46:35.418Z",
     "2130209164953841732": "2026-12-08T22:11:17.969Z",
     "2131467464085262744": "2026-12-15T22:55:53.885Z",
-    "2131494304573215049": "2026-12-15T22:55:58.494Z"
+    "2131494304573215049": "2026-12-15T22:55:58.494Z",
+    "2131634402371518654": "2026-12-15T22:56:02.934Z"
   },
   "pending": [
-    {
-      "id": "2131634402371518654",
-      "post": {
-        "id": "2131634402371518654",
-        "canonicalId": "2131634402371518654",
-        "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
-        "createdAt": "2026-12-12T06:17:00.000Z",
-        "url": "https://x.com/thsottiaux/status/2131634402371518654",
-        "media": [],
-        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
-        "hasArticle": false
-      },
-      "attempts": 1,
-      "status": "sending",
-      "lastAttemptAt": "2026-12-15T22:55:59.811Z"
-    },
     {
       "id": "2131814510151516209",
       "post": {

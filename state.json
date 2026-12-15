@@ -58,33 +58,10 @@
     "2127647342405054646": "2026-12-01T11:11:12.128Z",
     "2128395632465576043": "2026-12-03T11:46:35.418Z",
     "2130209164953841732": "2026-12-08T22:11:17.969Z",
-    "2131467464085262744": "2026-12-15T22:55:53.885Z"
+    "2131467464085262744": "2026-12-15T22:55:53.885Z",
+    "2131494304573215049": "2026-12-15T22:55:58.494Z"
   },
   "pending": [
-    {
-      "id": "2131494304573215049",
-      "post": {
-        "id": "2131494304573215049",
-        "canonicalId": "2131494304573215049",
-        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
-        "createdAt": "2026-12-11T21:00:18.000Z",
-        "url": "https://x.com/thsottiaux/status/2131494304573215049",
-        "media": [
-          {
-            "mediaKey": "2131493575963914240",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
-            "altText": null
-          }
-        ],
-        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
-        "hasArticle": false
-      },
-      "attempts": 1,
-      "status": "sending",
-      "lastAttemptAt": "2026-12-15T22:55:55.286Z"
-    },
     {
       "id": "2131634402371518654",
       "post": {

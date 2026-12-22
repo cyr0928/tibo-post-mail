@@ -3,8 +3,8 @@
   "username": "thsottiaux",
   "userId": "1953337039510003712",
   "initializedAt": "2026-10-17T15:51:01.628Z",
-  "sinceId": "2134413765903069224",
-  "lastSuccessAt": "2026-12-20T17:31:19.760Z",
+  "sinceId": "2135244540336316427",
+  "lastSuccessAt": "2026-12-22T10:01:40.311Z",
   "sent": {
     "2111492028177723532": "2026-10-17T17:59:18.423Z",
     "2111492673890824348": "2026-10-17T17:59:22.900Z",
@@ -72,6 +72,37 @@
     "2133735828254077216": "2026-12-18T15:18:02.006Z",
     "2134008577266188647": "2026-12-19T22:02:56.609Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "2134916389551132815",
+      "post": {
+        "id": "2134916389551132815",
+        "canonicalId": "2134916389551132815",
+        "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+        "createdAt": "2026-12-21T07:38:26.000Z",
+        "url": "https://x.com/thsottiaux/status/2134916389551132815",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2135243751832363451",
+      "post": {
+        "id": "2135243751832363451",
+        "canonicalId": "2135243751832363451",
+        "text": "Daybreak users, what could we improve? Big or small.",
+        "createdAt": "2026-12-22T05:19:16.000Z",
+        "url": "https://x.com/thsottiaux/status/2135243751832363451",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    }
+  ],
   "testEmailSentAt": "2026-10-17T15:47:19.909Z"
 }

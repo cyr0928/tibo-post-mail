@@ -3,8 +3,8 @@
   "username": "thsottiaux",
   "userId": "1953337039510003712",
   "initializedAt": "2026-10-17T15:51:01.628Z",
-  "sinceId": "2135894450614550969",
-  "lastSuccessAt": "2026-12-24T09:17:52.236Z",
+  "sinceId": "2137032230476333092",
+  "lastSuccessAt": "2026-12-27T21:00:34.946Z",
   "sent": {
     "2111492028177723532": "2026-10-17T17:59:18.423Z",
     "2111492673890824348": "2026-10-17T17:59:22.900Z",
@@ -77,6 +77,67 @@
     "2135836404206977379": "2026-12-24T09:18:02.187Z",
     "2135873593020199358": "2026-12-24T09:18:07.033Z"
   },
-  "pending": [],
+  "pending": [
+    {
+      "id": "2136546208084885541",
+      "post": {
+        "id": "2136546208084885541",
+        "canonicalId": "2136546208084885541",
+        "text": "Merry Christmas",
+        "createdAt": "2026-12-25T19:34:45.000Z",
+        "url": "https://x.com/thsottiaux/status/2136546208084885541",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2136700390423064813",
+      "post": {
+        "id": "2136700390423064813",
+        "canonicalId": "2136700390423064813",
+        "text": "Megacooked a christmas dinner",
+        "createdAt": "2026-12-26T05:47:25.000Z",
+        "url": "https://x.com/thsottiaux/status/2136700390423064813",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2136950463580999714",
+      "post": {
+        "id": "2136950463580999714",
+        "canonicalId": "2136950463580999714",
+        "text": "It is time",
+        "createdAt": "2026-12-26T22:21:07.000Z",
+        "url": "https://x.com/thsottiaux/status/2136950463580999714",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    },
+    {
+      "id": "2137032230476333092",
+      "post": {
+        "id": "2137032230476333092",
+        "canonicalId": "2137032230476333092",
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "createdAt": "2026-12-27T03:46:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "media": [],
+        "textNotice": "免费来源未提供全文完整性证明；以下为来源返回的全部原文，可能存在未识别的缺失。",
+        "hasArticle": false
+      },
+      "attempts": 0,
+      "status": "pending"
+    }
+  ],
   "testEmailSentAt": "2026-10-17T15:47:19.909Z"
 }
